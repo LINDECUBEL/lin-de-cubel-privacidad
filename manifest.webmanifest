@@ -1,0 +1,19 @@
+{
+  "name": "Lin de Cubel - Club Ciclista",
+  "short_name": "Lin de Cubel",
+  "description": "App del Club Ciclista Lin de Cubel: salidas, socios, tienda y Strava.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#8cc63e",
+  "theme_color": "#a4c639",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
